@@ -1,1 +1,0 @@
-/home/pc-de-titouan/delivery/perso/ambilights-embedded/Ambilights/frdm_mcxn947_blank/release/mcux_config.h

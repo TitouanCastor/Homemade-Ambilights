@@ -1,0 +1,18 @@
+# Build outputs
+/debug/
+/release/
+*.bin
+*.elf
+
+# Machine-specific files, regenerated locally
+/__repo__
+/cfg_tools/
+
+# Per-machine copies of templates/ (created by ./setup.sh, free to edit locally)
+/mcux_include.json
+/.vscode/mcuxpresso-tools.json
+
+# Config Tools backups
+*.bak
+
+.vscode/

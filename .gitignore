@@ -10,9 +10,7 @@
 
 # Per-machine copies of templates/ (created by ./setup.sh, free to edit locally)
 /mcux_include.json
-/.vscode/mcuxpresso-tools.json
+/.vscode
 
 # Config Tools backups
 *.bak
-
-.vscode/
